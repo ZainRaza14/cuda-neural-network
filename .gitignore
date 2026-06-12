@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+neural_network
+
+# Training data (large files)
+*.csv
+*.arff
+
+# Saved weights
+*.weights
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
